@@ -1,0 +1,17 @@
+$ git branch -avv
+  bug-fix-revert                7d22fbe [origin/bug-fix-revert] Revert "Update README description"
+  bug-fix-typo                  092b659 Update README description
+* main                          fefbdd0 [origin/main] Add pull request verification
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert 7d22fbe Revert "Update README description"
+  remotes/origin/main           fefbdd0 Add pull request verification
+
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	github-branches
+
+nothing added to commit but untracked files present (use "git add" to track)
